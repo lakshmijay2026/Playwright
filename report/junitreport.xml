@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="6.892510000000001">
+<testsuite name="Screenshot.spec.ts" timestamp="2026-12-07T05:38:52.881Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.098" errors="0">
+<testcase name="screenshot-usingconfig" classname="Screenshot.spec.ts" time="5.098">
+</testcase>
+</testsuite>
+</testsuites>

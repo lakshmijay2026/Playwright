@@ -1,0 +1,15 @@
+{
+    "url":"https://www.saucedemo.com/",
+    "username":"standard_user",
+    "password":"secret_sauce",
+    "HomeUrl":"https://www.saucedemo.com/inventory.html",
+    "CartUrl":"https://www.saucedemo.com/cart.html",
+    "CheckOutUrl":"https://www.saucedemo.com/checkout-step-one.html",
+    "checkout2Url":"https://www.saucedemo.com/checkout-step-two.html",
+    "FirstName":"Lakshmi",
+    "LastName":"Mallika",
+    "PostaCode":"12345",
+    "AssertionData":"Thank you for your order!",
+    "filter":"Price (low to high)"
+    
+}

@@ -1,0 +1,17 @@
+{
+    "url":"https://demoqa.com/automation-practice-form",
+    "firstName":"Lakshmi",
+    "lastName":"M",
+    "email":"lakshmi@gmail.com",
+    "gender":"Female",
+    "mobile":"9037645787",
+    "Year":"1988",
+    "Month":"September",
+    "date":"30",
+    "Subjects":"Maths",
+    "Hobbies":["Sports","Music"],
+    "file":"C:/Users/Jayakrishnan/Pictures/water bottle dj.JPG",
+    "address":"Thiruvananthapuram,Kerala",
+    "State":"Haryana",
+    "City":"Karnal"
+}

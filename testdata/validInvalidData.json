@@ -1,0 +1,48 @@
+{
+    "valid":[
+{
+    "id":1,
+    "url":"https://www.saucedemo.com/",
+    "username":"standard_user",
+    "password":"secret_sauce",
+    "Assertion":"https://www.saucedemo.com/inventory.html"
+},
+{
+    "id":2,
+    "url":"https://www.saucedemo.com/",
+    "username":"problem_user",
+    "password":"secret_sauce",
+    "Assertion":"https://www.saucedemo.com/inventory.html"
+},
+{
+    "id":3,
+    "url":"https://www.saucedemo.com/",
+    "username":"performance_glitch_user",
+    "password":"secret_sauce",
+    "Assertion":"https://www.saucedemo.com/inventory.html"
+}
+],
+    "invalid":[
+{
+    "id":1,
+    "url":"https://www.saucedemo.com/",
+    "username":"wronguser",
+    "password":"secret_sauce",
+    "Assertion":"https://www.saucedemo.com/"
+},
+{
+    "id":2,
+    "url":"https://www.saucedemo.com/",
+    "username":"problem_user",
+    "password":"wrongpassword",
+    "Assertion":"https://www.saucedemo.com/"
+},
+{
+    "id":3,
+    "url":"https://www.saucedemo.com/",
+    "username":"",
+    "password":"",
+    "Assertion":"https://www.saucedemo.com/"
+}
+]
+}
